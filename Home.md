@@ -1,7 +1,7 @@
 # Installation Steps
 
 - Add new server
-- Configure DNS with A record so that `vpn.wakoma.net` points to server's public IP address
+- [Optional] Configure DNS with A record so that `vpn.wakoma.net` points to server's public IP address
 - `ssh root@vpn.wakoma.net`
 - `bash <(curl -Ls kutt.it/wakomavpn)`
 - Use defaults unless advised otherwise:
