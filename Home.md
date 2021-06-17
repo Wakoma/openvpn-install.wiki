@@ -1,9 +1,11 @@
 # Installation Steps
 
 - Add new server
-- [Optional] Configure DNS with A record so that `vpn.wakoma.net` points to server's public IP address
-- `ssh root@vpn.wakoma.net`
-- `bash <(curl -Ls kutt.it/wakomavpn)`
+- [Optional] Configure DNS with A record so that `vpn.lokal.network` points to server's public IP address
+- `ssh root@vpn.lokal.network`
+- `curl -Ls kutt.it/lokalvpn --output openvpn-install.sh`
+- `chmod +x openvpn-install.sh`
+- `./openvpn-install.sh`
 - Use defaults unless advised otherwise:
 
 ```
@@ -30,4 +32,4 @@ The name must consist of alphanumeric character. It may also include an undersco
 Client name: client-1
 ```
 
-- `scp root@vpn.wakoma.net:/root/client-1.ovpn ~/Downloads/`
+- `scp root@vpn.lokal.network:/root/client-1.ovpn ~/Downloads/`
